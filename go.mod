@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/evanw/esbuild v0.15.13
-	github.com/gofiber/fiber/v2 v2.52.14
+	github.com/gofiber/fiber/v2 v2.52.16
 	gorm.io/datatypes v1.0.7
 	gorm.io/driver/postgres v1.4.5
 	gorm.io/gorm v1.24.1
