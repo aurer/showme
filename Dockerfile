@@ -1,4 +1,4 @@
-FROM golang:1.19.2-alpine AS build
+FROM golang:1.27.5-alpine AS build
 WORKDIR /build
 ADD go.* ./
 RUN go mod download
