@@ -3,7 +3,7 @@ module showme
 go 1.25.0
 
 require (
-	github.com/evanw/esbuild v0.15.13
+	github.com/evanw/esbuild v0.28.2
 	github.com/gofiber/fiber/v2 v2.52.14
 	gorm.io/datatypes v1.0.7
 	gorm.io/driver/postgres v1.4.5
